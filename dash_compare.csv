@@ -1,0 +1,21 @@
+ticker,model,RMSE 1 day,RMSE 3 days,RMSE 5 days,average RMSE
+TSLA,SARIMAX without tweets,9.04,12.63,14.83,12.17
+TSLA,SARIMAX with tweets,9.26,13.06,15.07,12.46
+TSLA,LSTM without tweets,36.12,53.96,74.55,54.88
+TSLA,LSTM with tweets,31.18,43.67,58.3,44.38
+AAPL,SARIMAX without tweets,2.26,3.4,4.46,3.37
+AAPL,SARIMAX with tweets,2.23,3.41,4.5,3.38
+AAPL,LSTM without tweets,5.95,13.63,19.87,13.15
+AAPL,LSTM with tweets,4.13,8.5,12.37,8.33
+BA,SARIMAX without tweets,5.01,9.54,11.1,8.55
+BA,SARIMAX with tweets,4.84,9.21,10.84,8.3
+BA,LSTM without tweets,8.61,20.42,30.94,19.99
+BA,LSTM with tweets,9.54,24.92,42.17,25.54
+DIS,SARIMAX without tweets,5.31,8.35,10.93,8.2
+DIS,SARIMAX with tweets,5.16,8.35,10.94,8.15
+DIS,LSTM without tweets,6.72,16.39,29.0,17.37
+DIS,LSTM with tweets,7.24,17.26,29.36,17.95
+AMZN,SARIMAX without tweets,1.65,3.2,3.88,2.91
+AMZN,SARIMAX with tweets,1.65,3.19,3.88,2.91
+AMZN,LSTM without tweets,2.26,5.29,7.74,5.1
+AMZN,LSTM with tweets,2.69,5.51,8.22,5.47
