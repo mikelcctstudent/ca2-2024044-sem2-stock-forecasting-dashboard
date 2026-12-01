@@ -60,7 +60,8 @@ with st.sidebar:
 # The charts have a height of 320 pixels, so they are easy to read and all the results still fit on 1 screen
 def style_chart(fig, title, y_title):
     fig.update_layout(dict(plot_bgcolor = 'white'), showlegend = True, height = 320,
-                      margin = dict(l = 70, r = 20, t = 50, b = 30),
+                      # The bottom margin is 60 pixels, so the years (2020 and 2021) below the dates are not cut
+                      margin = dict(l = 70, r = 20, t = 50, b = 60),
                       title = dict(text = title, font = dict(color = 'black')))
     # Both charts show the same dates (the last 3 months), following Tufte's principle of small multiples
     fig.update_xaxes(showgrid = True, gridwidth = 1, gridcolor = 'lightgrey',
