@@ -11,7 +11,7 @@ import plotly.graph_objects as go # We used it for creating the interactive Plot
 # because it uses the full screen width to show more data
 st.set_page_config(
     page_title = 'App Stock Price Forecasting Dashboard',
-    page_icon = '📈',
+    page_icon = "IE",
     layout = 'wide',
     initial_sidebar_state = 'expanded')
 
